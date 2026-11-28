@@ -1,0 +1,10 @@
+<resources>
+    <color name="bg">#0F1620</color>
+    <color name="surface">#18212D</color>
+    <color name="divider">#253142</color>
+    <color name="primary">#2F7BF5</color>
+    <color name="text">#E8EDF3</color>
+    <color name="text2">#9AA7B8</color>
+    <color name="ok">#3DBE7A</color>
+    <color name="warn">#F0A030</color>
+</resources>
